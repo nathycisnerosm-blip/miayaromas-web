@@ -10,7 +10,7 @@ Sitio en línea: https://miayaromas.online
 - **Pedidos por WhatsApp**: cada vela tiene su botón «Pedir» que abre el chat con el nombre de la vela ya escrito. No hay carrito ni pago en línea.
 - **Filtros por ocasión** (Navidad, novena, regalos, decoración, etc.) y **por colección** (tipo de envase).
 - **Portada** con carrusel, compra por ocasión, destacados, «Cómo pedir» y banner de regalos.
-- **Precio opcional**: si una vela no tiene precio cargado, se muestra «consulta por WhatsApp».
+- **Precio opcional**: si una vela no tiene precio cargado, se muestra «Consulta el precio por WhatsApp».
 - **Página de ajustes** (Ajustes › Mía & Aromas) para cambiar WhatsApp, correo, Instagram y ciudad sin tocar código.
 - **Contenido inicial**: al activar el tema se crean las ocasiones, las colecciones, velas de ejemplo y las páginas básicas.
 - Menú móvil, botón flotante de WhatsApp y diseño adaptado a celulares.
